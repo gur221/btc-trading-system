@@ -1,0 +1,11 @@
+# 운용 상태·실거래 기록·데이터는 공개하지 않는다
+runs/
+*.jsonl
+*.db
+btc_data/
+.env
+*.env
+*.bat
+__pycache__/
+.venv/
+.DS_Store
